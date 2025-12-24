@@ -125,7 +125,7 @@ No cubre en profundidad:
 
 Continúa con:
 
-👉 **[Instalación](wiki/02-instalacion.md)** – Cómo ejecutar Annotix localmente y preparar el entorno de desarrollo
+👉 **[Instalación](02-instalacion)** – Cómo ejecutar Annotix localmente y preparar el entorno de desarrollo
 
 ---
 
