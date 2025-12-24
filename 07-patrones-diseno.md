@@ -200,7 +200,7 @@ Esta arquitectura ayuda a detectarlos rápidamente.
 
 Continúa con:
 
-👉 **[08 - Flujo de la Aplicación](08-flujo-aplicacion.md)** – Cómo interactúan los componentes en tiempo real
+👉 **[08 - Flujo de la Aplicación](08-flujo-aplicacion)** – Cómo interactúan los componentes en tiempo real
 
 ---
 

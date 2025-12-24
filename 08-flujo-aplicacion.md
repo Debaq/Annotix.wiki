@@ -222,12 +222,6 @@ App Load
 
 ---
 
-## 📌 Relación con otros documentos
+Continúa con:
 
-* Arquitectura general → `03-arquitectura.md`
-* Patrones de diseño → `07-patrones-diseno.md`
-* Gestión de estado → futuros documentos
-
----
-
-**Última actualización**: Diciembre 2025
+👉 **[09 - CanvasManager](09-canvas-manager)** – Cómo se gestionan los canvas

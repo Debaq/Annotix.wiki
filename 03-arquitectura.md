@@ -202,7 +202,7 @@ Este flujo es consistente para todos los tipos de proyectos.
 
 Continúa con:
 
-👉 **[04 - Glosario](04-glosario.md)** – Definición de términos y conceptos clave
+👉 **[04 - Glosario](04-glosario)** – Definición de términos y conceptos clave
 
 ---
 

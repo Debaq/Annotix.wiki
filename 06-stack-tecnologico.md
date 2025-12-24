@@ -229,7 +229,7 @@ Estas decisiones son conscientes y alineadas con los objetivos del proyecto.
 
 Continúa con:
 
-👉 **[07 - Patrones de Diseño](07-patrones-diseno.md)** – Estructura interna del código
+👉 **[07 - Patrones de Diseño](07-patrones-diseno)** – Estructura interna del código
 
 ---
 

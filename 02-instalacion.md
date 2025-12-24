@@ -177,7 +177,7 @@ Más detalles en:
 
 Continúa con:
 
-👉 **[03 - Arquitectura General](03-arquitectura.md)** – Cómo está diseñado Annotix a alto nivel
+👉 **[03 - Arquitectura General](03-arquitectura)** – Cómo está diseñado Annotix a alto nivel
 
 ---
 

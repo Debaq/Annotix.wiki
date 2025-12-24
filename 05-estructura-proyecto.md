@@ -222,7 +222,7 @@ Esta estructura facilita:
 
 Continúa con:
 
-👉 **[06 - Stack Tecnológico](06-stack-tecnologico.md)** – Tecnologías utilizadas y justificación
+👉 **[06 - Stack Tecnológico](06-stack-tecnologico)** – Tecnologías utilizadas y justificación
 
 ---
 

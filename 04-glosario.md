@@ -212,7 +212,7 @@ Si se agregan nuevos conceptos, herramientas o flujos, se recomienda actualizar 
 
 Continúa con:
 
-👉 **[05 - Estructura del Proyecto](05-estructura-proyecto.md)** – Organización de carpetas y archivos
+👉 **[05 - Estructura del Proyecto](05-estructura-proyecto)** – Organización de carpetas y archivos
 
 ---
 
