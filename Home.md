@@ -10,41 +10,41 @@ Esta wiki describe en detalle la arquitectura interna, decisiones de diseño y f
 
 ### 🎯 Para empezar
 
-* **[Introducción](01-introduccion.md)** — Visión general del proyecto y objetivos
-* **[Instalación](02-instalacion.md)** — Requisitos y puesta en marcha
-* **[Arquitectura General](03-arquitectura.md)** — Diseño de alto nivel del sistema
-* **[Glosario](04-glosario.md)** — Términos y conceptos clave
+* **[Introducción](01-introduccion)** — Visión general del proyecto y objetivos
+* **[Instalación](02-instalacion)** — Requisitos y puesta en marcha
+* **[Arquitectura General](03-arquitectura)** — Diseño de alto nivel del sistema
+* **[Glosario](04-glosario)** — Términos y conceptos clave
 
 ### 🏗️ Arquitectura y Diseño
 
-* **[Estructura del Proyecto](05-estructura-proyecto.md)** — Organización de carpetas y archivos
-* **[Stack Tecnológico](06-stack-tecnologico.md)** — Tecnologías utilizadas y justificación
-* **[Patrones de Diseño](07-patrones-diseno.md)** — Principios arquitectónicos aplicados
-* **[Flujo de la Aplicación](08-flujo-aplicacion.md)** — Ciclo de vida y flujo de eventos
+* **[Estructura del Proyecto](05-estructura-proyecto)** — Organización de carpetas y archivos
+* **[Stack Tecnológico](06-stack-tecnologico)** — Tecnologías utilizadas y justificación
+* **[Patrones de Diseño](07-patrones-diseno)** — Principios arquitectónicos aplicados
+* **[Flujo de la Aplicación](08-flujo-aplicacion)** — Ciclo de vida y flujo de eventos
 
 ### 🎨 Núcleo del Canvas
 
-* **[Canvas Manager](09-canvas-manager.md)** — Gestión central del canvas
-* **[Tool Manager](10-tool-manager.md)** — Registro y control de herramientas
-* **[Tools](11-tools.md)** — Implementación de herramientas (select, pan, draw, etc.)
-* **[Keyboard Manager](12-keyboard-manager.md)** — Atajos de teclado y bindings
-* **[History Manager](13-history-manager.md)** — Undo / Redo y gestión de acciones
+* **[Canvas Manager](09-canvas-manager)** — Gestión central del canvas
+* **[Tool Manager](10-tool-manager)** — Registro y control de herramientas
+* **[Tools](11-tools)** — Implementación de herramientas (select, pan, draw, etc.)
+* **[Keyboard Manager](12-keyboard-manager)** — Atajos de teclado y bindings
+* **[History Manager](13-history-manager)** — Undo / Redo y gestión de acciones
 
 ### 🖥️ Interfaz de Usuario
 
-* **[UI Manager](14-ui-manager.md)** — Estado visual y sincronización UI
-* **[Gallery Manager](15-gallery-manager.md)** — Gestión de imágenes y navegación
+* **[UI Manager](14-ui-manager)** — Estado visual y sincronización UI
+* **[Gallery Manager](15-gallery-manager)** — Gestión de imágenes y navegación
 
 ### 🚀 Inicialización y Comunicación
 
-* **[App Init](16-app-init.md)** — Secuencia de arranque de la aplicación
-* **[Event Bus](17-event-bus.md)** — Sistema de eventos desacoplado
+* **[App Init](16-app-init)** — Secuencia de arranque de la aplicación
+* **[Event Bus](17-event-bus)** — Sistema de eventos desacoplado
 
 ### 🛡️ Robustez y Mantenimiento
 
-* **[Error Handling](18-error-handling.md)** — Manejo de errores y fallos controlados
-* **[Debugging](19-debugging.md)** — Estrategias y técnicas de depuración
-* **[Performance](20-performance.md)** — Consideraciones de rendimiento y optimización
+* **[Error Handling](18-error-handling)** — Manejo de errores y fallos controlados
+* **[Debugging](19-debugging)** — Estrategias y técnicas de depuración
+* **[Performance](20-performance)** — Consideraciones de rendimiento y optimización
 
 ---
 
