@@ -1,81 +1,37 @@
-# 🏠 Wiki de Annotix
+# 🏠 Annotix Wiki
 
-Bienvenido a la **documentación técnica oficial de Annotix**, una aplicación web orientada a la anotación gráfica, edición visual y manipulación de elementos sobre un canvas interactivo.
-
-Esta wiki describe en detalle la arquitectura interna, decisiones de diseño y funcionamiento de cada uno de los módulos principales del sistema.
+Documentación técnica de la versión moderna de Annotix (React + TypeScript), orientada a arquitectura, operación y evolución del producto.
 
 ---
 
-## 📚 Índice Principal
+## 📚 Índice
 
-### 🎯 Para empezar
-
-* **[Introducción](01-introduccion)** — Visión general del proyecto y objetivos
-* **[Instalación](02-instalacion)** — Requisitos y puesta en marcha
-* **[Arquitectura General](03-arquitectura)** — Diseño de alto nivel del sistema
-* **[Glosario](04-glosario)** — Términos y conceptos clave
-
-### 🏗️ Arquitectura y Diseño
-
-* **[Estructura del Proyecto](05-estructura-proyecto)** — Organización de carpetas y archivos
-* **[Stack Tecnológico](06-stack-tecnologico)** — Tecnologías utilizadas y justificación
-* **[Patrones de Diseño](07-patrones-diseno)** — Principios arquitectónicos aplicados
-* **[Flujo de la Aplicación](08-flujo-aplicacion)** — Ciclo de vida y flujo de eventos
-
-### 🎨 Núcleo del Canvas
-
-* **[Canvas Manager](09-canvas-manager)** — Gestión central del canvas
-* **[Tool Manager](10-tool-manager)** — Registro y control de herramientas
-* **[Tools](11-tools)** — Implementación de herramientas (select, pan, draw, etc.)
-* **[Keyboard Manager](12-keyboard-manager)** — Atajos de teclado y bindings
-* **[History Manager](13-history-manager)** — Undo / Redo y gestión de acciones
-
-### 🖥️ Interfaz de Usuario
-
-* **[UI Manager](14-ui-manager)** — Estado visual y sincronización UI
-* **[Gallery Manager](15-gallery-manager)** — Gestión de imágenes y navegación
-
-### 🚀 Inicialización y Comunicación
-
-* **[App Init](16-app-init)** — Secuencia de arranque de la aplicación
-* **[Event Bus](17-event-bus)** — Sistema de eventos desacoplado
-
-### 🛡️ Robustez y Mantenimiento
-
-* **[Error Handling](18-error-handling)** — Manejo de errores y fallos controlados
-* **[Debugging](19-debugging)** — Estrategias y técnicas de depuración
-* **[Performance](20-performance)** — Consideraciones de rendimiento y optimización
+1. [Visión y objetivos](01-vision-y-objetivos)
+2. [Instalación y setup](02-instalacion-y-setup)
+3. [Arquitectura moderna](03-arquitectura-moderna)
+4. [Flujo de uso](04-flujo-de-uso)
+5. [Datos y Dexie](05-datos-y-dexie)
+6. [Canvas y herramientas](06-canvas-y-herramientas)
+7. [Import / Export](07-import-export)
+8. [Inferencia y entrenamiento](08-inferencia-y-entrenamiento)
+9. [Convenciones y contribución](09-convenciones-y-contribucion)
+10. [Roadmap y fases](10-roadmap-y-fases)
 
 ---
 
-## 🤝 Contribuir a la Wiki
+## 🎯 Cómo usar esta Wiki
 
-Esta wiki está pensada como documentación técnica viva.
-
-### Guías para contribuir:
-
-1. Mantén el enfoque técnico y descriptivo
-2. Usa Markdown estándar
-3. Explica el *por qué*, no solo el *qué*
-4. Incluye diagramas o ejemplos cuando aporten claridad
-5. Actualiza este índice si agregas nuevas secciones
+- Si recién partes, comienza por instalación y flujo de uso.
+- Si desarrollas features, revisa arquitectura + canvas + datos.
+- Si trabajas en compatibilidad, ve a import/export y normalización.
 
 ---
 
-## 📌 Notas Finales
+## 🔗 Relación con otros documentos
 
-Esta documentación **no es un tutorial paso a paso**, sino una referencia técnica pensada para:
-
-* Comprender la arquitectura interna
-* Facilitar mantenimiento y extensión
-* Justificar decisiones de diseño
+- `README.md`: onboarding y uso rápido.
+- `CLAUDE.md`: especificación técnica extensa y roadmap detallado.
 
 ---
 
-<div align="center">
-
-**Última actualización**: Diciembre 2025
-
-[⬆️ Volver arriba](#-wiki-de-annotix)
-
-</div>
+**Última actualización:** Febrero 2026
