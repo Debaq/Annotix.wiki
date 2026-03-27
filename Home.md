@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tecmedhub/annotix/main/public/logo.png" alt="Annotix Logo" width="120" />
+  <img src="https://raw.githubusercontent.com/Debaq/Annotix/main/public/logo.png" alt="Annotix Logo" width="120" />
 </p>
 
 <h1 align="center">Annotix Wiki</h1>
